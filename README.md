@@ -1,33 +1,35 @@
 # 📦 Sistema de Control de Inventario
-Aplicación de escritorio desarrollada en Java con conexión a Oracle Database, orientada a la gestión de productos mediante operaciones CRUD
+Aplicación de escritorio desarrollada en Java con conexión a Oracle Database, orientada al registro, actualización y gestión de productos mediante una interfaz gráfica.
 
 ## 🚀 Funcionalidades
-- Registro de productos
-- Modificación de productos
-- Eliminación de productos
-- Validación de datos ingresados por el usuario
-- Conexión a base de datos Oracle mediante JDBC
+- Registro de nuevos productos.
+- Consulta y visualización de productos registrados.
+- Modificación de la información de productos.
+- Eliminación de productos.
+- Gestión de información de productos: código, descripción, stock y precio.
+- Selección de productos desde una tabla para cargar su información y realizar modificaciones o eliminaciones.
 
 ## 🛠 Tecnologías utilizadas
-- Java (Swing)
-- JDBC
-- Oracle Database
-- NetBeans IDE
+- Java.
+- Java Swing (interfaz gráfica).
+- JDBC (conexión a base de datos).
+- Oracle Database.
+- NetBeans IDE.
 
 ## 🗄 Base de Datos
 El repositorio incluye el script:
 - crear_tablas_productos.sql
 
-Conexión a base de datos Oracle mediante JDBC
+Conexión y gestión de información mediante JDBC y consultas SQL en Oracle Database.
 
 ## 📌 Arquitectura
 El proyecto está organizado en capas:
-- Datos (DAO) → acceso a base de datos
-- Negocio → lógica del sistema
-- Vista → interfaz gráfica en Swing
+- Datos: representación de productos mediante entidades y acceso a Oracle Database mediante el patrón DAO.
+- Negocio: gestión de las operaciones de registro, modificación, eliminación y consulta de productos.
+- Vista: interfaz gráfica desarrollada con Java Swing para la gestión y visualización del inventario.
 
 ## 📚 Estado del proyecto
-Proyecto académico en constante mejora, desarrollado como práctica de conexión Java–Oracle y arquitectura en capas
+Proyecto académico en constante mejora, desarrollado como práctica de programación en Java, conexión a bases de datos Oracle mediante JDBC y aplicación de arquitectura de tres capas.
 
 ## 👩‍💻 Autora
 Bryllit Bejar
